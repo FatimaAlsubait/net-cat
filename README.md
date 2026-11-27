@@ -139,22 +139,6 @@ Clients can disconnect from the chat using `Ctrl+C` or by closing their connecti
 6. Messages sent by any client are formatted and broadcast to all connected users.
 7. When a client disconnects, the server removes them and broadcasts a departure notification.
 
-## Allowed Packages
-
-The project uses the permitted Go standard library packages, including:
-
-- `io`
-- `log`
-- `os`
-- `fmt`
-- `net`
-- `sync`
-- `time`
-- `bufio`
-- `errors`
-- `strings`
-- `reflect`
-
 ## What We Learned
 
 Throughout this project, we gained practical experience with:
